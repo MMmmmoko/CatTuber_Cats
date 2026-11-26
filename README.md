@@ -1,5 +1,7 @@
 
 # CatTuber_Cats
+注意！！！此文档已过期，建模方式和最新版本CatTuber模型有出入，角色模型暂时可以按默认模型进行建模，其他模型请等待信息更新。
+
 这个库提供了必要的演示模型和资料供[CatTuber](https://store.steampowered.com/app/1337970)用户了解学习如何制作CatTuber模型。
 
 [English](https://github.com/MMmmmoko/CatTuber_Cats/blob/main/README_EN.md)(Construction has not started)
